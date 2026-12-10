@@ -30,4 +30,4 @@ python generate_report.py          # site/index.html 생성
 - Level 5: 테스트를 깨뜨린 PR에서 quality 실패 → deploy 미실행 확인 → 수정 후 PASS → main 병합 후 배포
 
 ## 배포 URL
-- GitHub Pages: (배포 후 주소 기입)
+- GitHub Pages: https://joyjoo22.github.io/orderlab-project/
